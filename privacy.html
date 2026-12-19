@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy &amp; Terms · The Work You're Avoiding</title>
+<meta name="description" content="What this site collects (an email if you choose to unlock, basic reading stats), what we do with it, and the terms of use.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="B-worldly">
+<meta name="theme-color" content="#0f1216">
+<link rel="canonical" href="privacy.html">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Work You&#x27;re Avoiding">
+<meta property="og:title" content="Privacy &amp; Terms">
+<meta property="og:description" content="What this site collects (an email if you choose to unlock, basic reading stats), what we do with it, and the terms of use.">
+<meta property="og:url" content="https://www.offloadhours.com/StartABusinessbook/privacy.html">
+<meta property="og:image" content="https://www.offloadhours.com/StartABusinessbook/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy &amp; Terms">
+<meta name="twitter:description" content="What this site collects (an email if you choose to unlock, basic reading stats), what we do with it, and the terms of use.">
+<meta name="twitter:image" content="https://www.offloadhours.com/StartABusinessbook/og-default.png">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy & Terms", "url": "https://www.offloadhours.com/StartABusinessbook/privacy.html", "description": "What this site collects (an email if you choose to unlock, basic reading stats), what we do with it, and the terms of use."}</script>
+</head><body data-slug="privacy" data-free="1">
+<a class="skip" href="privacy.html#main">Skip to content</a>
+<header class="top"><a href="index.html" class="brand">The Work You're Avoiding</a>
+<span class="tag">free &middot; every claim is a real clip you can check</span></header>
+<main id="main">
+<article>
+<h1>Privacy &amp; Terms</h1>
+<p class="chlabel" style="text-transform:none;letter-spacing:0">Last updated: July 6, 2026</p>
+
+<h2>The short version</h2>
+<p>This is a free book. If you give us your email to unlock it, we use it to send occasional
+notes about the book and related work we make — nothing else. We never sell, rent, or share
+your email with anyone. Unsubscribe anytime and we stop.</p>
+
+<h2>What we collect</h2>
+<ul>
+<li><strong>Your email address</strong>, only if you type it into the unlock box. That's the
+only personal information we ask for — no name, no account, no password.</li>
+<li><strong>Basic reading stats</strong>: which page was opened, the referring page, a random
+identifier stored in your browser (so two visits count as one reader, not two), whether the
+book is unlocked on that device, and a timestamp. No IP logging on our end, no fingerprinting,
+no ad trackers, no third-party analytics.</li>
+</ul>
+<p>Both go to our own self-hosted automation server — not to a third-party marketing platform.</p>
+
+<h2>What we store in your browser</h2>
+<p>Two small localStorage values: one remembering the book is unlocked on this device, one
+holding the random visitor identifier above. Clear your browser data and both are gone. We
+don't set cookies.</p>
+
+<h2>What we'll send you</h2>
+<p>Occasional emails about this book and related things we build. Low volume, no spam, and
+every email includes a way out. To unsubscribe or have your data deleted, reply to any email
+we've sent you and say so — we'll do it promptly.</p>
+
+<h2>Third parties on these pages</h2>
+<ul>
+<li><strong>YouTube</strong> — when you open a source clip, it's embedded from YouTube, and
+YouTube (Google) may set its own cookies per <a href="https://policies.google.com/privacy"
+rel="noopener">Google's privacy policy</a>. Clips don't load until you click them.</li>
+<li><strong>Google Fonts</strong> — the page loads two fonts from Google's servers, which
+means Google sees the font request (including your IP address) like any web request.</li>
+</ul>
+
+<h2>Terms of use</h2>
+<p>The book is free to read for personal use. It's opinion and education drawn from public
+interviews — not legal, financial, or professional advice, and results are never guaranteed.
+The embedded clips belong to their creators; these pages send you to them and claim no
+ownership. The site is provided as-is, without warranty of any kind.</p>
+
+<p><a href="index.html">&lsaquo; Back to the book</a></p>
+</article>
+</main>
+<footer>The clips belong to their creators; these pages send you to them. <a href="sources.html">See every source in one table &rsaquo;</a></footer>
+<script>
+(function(){
+  var VW="https://n8n.bworldtools.com/webhook/book-pageview"; if(!VW) return;
+  try{
+    var vid=localStorage.getItem('tw_vid');
+    if(!vid){ vid=Math.random().toString(36).slice(2)+Date.now().toString(36); localStorage.setItem('tw_vid',vid); }
+    var slug=(document.body.dataset&&document.body.dataset.slug)||location.pathname.split('/').pop().replace('.html','')||'index';
+    var body='page='+encodeURIComponent(slug)
+      +'&ref='+encodeURIComponent(document.referrer||'')
+      +'&vid='+encodeURIComponent(vid)
+      +'&unlocked='+(localStorage.getItem('tw_access')?'1':'0')
+      +'&ts='+Date.now();
+    if(navigator.sendBeacon){ navigator.sendBeacon(VW, new Blob([body],{type:'application/x-www-form-urlencoded'})); }
+    else{ fetch(VW,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}); }
+  }catch(_){}
+})();
+</script></body></html>
